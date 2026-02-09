@@ -8,7 +8,7 @@ import HomePage from './pages/HomePage.jsx';
 import {Toaster} from "react-hot-toast";
 import Loader from "./components/Loader.jsx";
 
-const socket = io('http://localhost:8000');
+const socket = io('https://pingme-server-tye0.onrender.com');
 
 const App = () => {
   const {authUser,isLoading} = useAuthUser();
