@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import useLogin from "../hooks/useLogin.js";
 import { Link } from 'react-router';
+import { Loader } from 'lucide-react';
 
 const LoginPage = () => {
     const { mutate: login,error,isPending} = useLogin();
@@ -79,7 +80,7 @@ const LoginPage = () => {
                     {/* Button */}
                     <div>
                         <button className='btn btn-info shadow w-full text-white'>
-                            {isPending? <span className="loading loading-ring loading-sm"/>:"Login"}
+                            {isPending? <Loader className='animate-spin'/>:"Login"}
                         </button>
                     </div>
                     {/* Signup page navigator box */}
