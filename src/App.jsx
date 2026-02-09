@@ -4,6 +4,7 @@ import { io } from 'socket.io-client';
 import useAuthUser from './hooks/useAuthUser';
 import LoginPage from './pages/LoginPage';
 import OnboardingPage from './pages/OnboardingPage';
+import HomePage from './pages/HomePage.jsx';
 import {Toaster} from "react-hot-toast";
 import Loader from "./components/Loader.jsx";
 
@@ -37,7 +38,7 @@ const App = () => {
         <Routes>
           <Route path='/' element={isAuthenticated?(
             isOnboarded?(
-              <h1>HomePage</h1>
+              <HomePage/>
             ):(
               <Navigate to="/onboarding"/>
             )
